@@ -10,8 +10,15 @@ namespace Task_1
     {
         static void Main(string[] args)
         {
-       
-               
+
+                
+            int X = 10000;
+            int Y = 5000;
+            Console.WriteLine($"Equation: {X} + {Y} = {X + Y:N}");
+            Console.WriteLine("Press any key to exit...");
+            Console.ReadKey();
+//_________________________________________________________________
+                
                  double pricePerSmall = 25;
                  double pricePerLarge = 35;
                double taxRate = 0.06;
